@@ -8,7 +8,7 @@
     "assert",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/vhdl_assert:0d9d472@sha256:7904ad9e1cabb2248470f4e17fc1f3cc1dd2bd1b68e5b5e23d84e9b5fda4e1af",
+  "image_name": "ghcr.io/cyber-dojo-languages/vhdl_assert:ac81121@sha256:9a2be275a2752225b5c1154f5e55d41a83d12e89b3ba215c55189cabf959082e",
   "visible_filenames": [
     "hiker_testbench.vhdl",
     "hiker.vhdl",
